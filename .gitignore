@@ -1,0 +1,18 @@
+# Binaries and tests
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Build output
+bin/
+dist/
+
+# IDE/editor
+.vscode/
+.idea/
+
+# Modules
+vendor/
